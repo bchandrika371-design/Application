@@ -1,0 +1,6 @@
+{
+  "name": "Vriksha Care",
+  "description": "Indian plant care reminder, 500+ Indian plant recognition, soil and fertilizer guides, rain-aware watering calendar, growth tracker, and gardening video community.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
